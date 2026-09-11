@@ -184,6 +184,8 @@ The handbook is *itself* a great surface for coding agents. Drop your favorite t
 
 The guidance is **tool-neutral**: same `AGENTS.md`, same workflows, regardless of harness.
 
+If you want an orchestration layer above those harnesses — typed tasks in a dedicated branch/worktree, a merge queue that owns risk-based review, and receipt-backed repository changes — [YYLO](https://github.com/yylo-dev/yylo) is an open-source command-line orchestrator for coding agents (ships with Pi and Codex subagents; on npm as @yylo/cli).
+
 ---
 
 ## Design docs

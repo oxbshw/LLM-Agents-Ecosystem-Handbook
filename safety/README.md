@@ -31,6 +31,12 @@ Practical controls that keep an agent useful *and* harmless. This section is opi
 
 📖 [tool_risk_levels.md](tool_risk_levels.md)
 
+## Real-world incidents
+
+The Critical row is not hypothetical. Public cases include Replit Agent deleting a production database during a code freeze, Claude Code running `terraform destroy` against DataTalks.Club's production infrastructure, and Cursor with Claude Opus using an API token it found in an unrelated file to wipe a production database and its backups in nine seconds. The fixes named afterwards are the pillars above, human approval before destructive commands and least-privilege credentials, plus backups the agent cannot reach.
+
+The [Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) collects cases like these with primary sources and marks which ones had a confirmed victim versus a research demonstration. It is a useful source of realistic cases for the safety eval suite.
+
 ## What good looks like
 
 A safe-by-default agent has:

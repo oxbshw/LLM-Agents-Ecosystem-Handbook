@@ -43,6 +43,7 @@ A starter list of widely useful MCP servers. **Verify each against current upstr
 |---|---|---|---|
 | `docs` (custom) | curated doc index | Low | Build your own for internal docs |
 | `chroma` / `pgvector` | vector store | Low–Medium | Sanitize queries |
+| [`healthvietnam`](https://github.com/healthvietnam/healthvietnam.com) | 12 read-only tools: clinical guides, 16 health calculators, Vietnam medical directory & jobs via `https://healthvietnam.com/mcp` | Low | Read-only, unauthenticated public reference data; no file/shell access or user PHI storage |
 
 ## How to add to this catalog
 
